@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>POS restaurant</title>
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mobile.css" />
+  </head>
+  <body>
+    <header class="container header">
+      <div class="header-left">
+        <h2 class="logo-title">
+          <span class="letter-p">P</span>
+          <span class="letter-o">O</span>
+          <span class="letter-s">S</span>
+        </h2>
+        <input
+          type="text"
+          class="search-bar"
+          placeholder="Search product or any order..."
+          aria-label="Search products"
+        />
+      </div>
+
+      <div class="header-right">
+        <div class="current-date">
+          <img src="./image/calendar.png" alt="calendar" class="icon" />
+          <span>October 18th 2002, 10:00AM</span>
+        </div>
+
+        <button class="btn-add">
+          <img src="./image/add.png" alt="plus" class="icon" />
+          ADD TABLE
+        </button>
+      </div>
+    </header>
+
+    <div class="main-layout">
+      <aside class="sidebar-left">
+        <nav class="nav-menu">
+          <div class="nav-item">
+            <i class="bx bx-home-alt-2 nav-icon"></i>
+            <span class="nav-text">Home</span>
+          </div>
+
+          <div class="nav-item active">
+            <i class="bx bx-grid-alt nav-icon"></i>
+            <span class="nav-text">Menu</span>
+          </div>
+
+          <div class="nav-item">
+            <i class="bx bx-wallet nav-icon"></i>
+            <span class="nav-text">Payment</span>
+          </div>
+
+          <div class="nav-item">
+            <i class="bx bx-notepad nav-icon"></i>
+            <span class="nav-text">Orders</span>
+          </div>
+
+          <div class="nav-item">
+            <i class="bx bx-cog nav-icon"></i>
+            <span class="nav-text">Settings</span>
+          </div>
+        </nav>
+      </aside>
+
+      <main class="middle-section">
+        <div class="menu-grid">
+          <!--card1-->
+          <div class="food-card">
+            <img
+              src="./image/2666ca8744e1f1ed8cdbc415ffc87d8b9c0208c7.jpg"
+              alt="chicken wings"
+              class="food-image"
+            />
+
+            <div class="card-details">
+              <h2 class="card-title">chicken wings</h2>
+
+              <div class="card-meta">
+                <span class="category-title">category:</span>
+                <div class="icons-group">
+                  <span class="badge-n">N</span>
+                  <img src="./image/Group.png" alt="spicy" class="icon-chili" />
+                  <img src="./image/Group.png" alt="spicy" class="icon-chili" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--card finish-->
+
+          <!--card2-->
+          <div class="food-card">
+            <img
+              src="./image/fried onions.jpg"
+              alt="chicken wings"
+              class="food-image"
+            />
+
+            <div class="card-details">
+              <h2 class="card-title">fried onions</h2>
+
+              <div class="card-meta">
+                <span class="category-title">category:</span>
+                <div class="icons-group">
+                  <span class="badge-n">N</span>
+                  <img src="./image/Group.png" alt="spicy" class="icon-chili" />
+                  <img src="./image/Group.png" alt="spicy" class="icon-chili" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--card finish-->
+
+          <!--card1-->
+          <div class="food-card">
+            <img
+              src="./image/summer salad.jpg"
+              alt="chicken wings"
+              class="food-image"
+            />
+
+            <div class="card-details">
+              <h2 class="card-title">summer salad</h2>
+
+              <div class="card-meta">
+                <span class="category-title">category:</span>
+                <div class="icons-group">
+                  <span class="badge-n">S</span>
+                  <img src="./image/Group.png" alt="spicy" class="icon-chili" />
+                  <img src="./image/Group.png" alt="spicy" class="icon-chili" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--card finish-->
+
+          <!--card1-->
+          <div class="food-card">
+            <img
+              src="./image/greek salad.jpg"
+              alt="chicken wings"
+              class="food-image"
+            />
+
+            <div class="card-details">
+              <h2 class="card-title">greek salad</h2>
+
+              <div class="card-meta">
+                <span class="category-title">category:</span>
+                <div class="icons-group">
+                  <span class="badge-n">S</span>
+                  <img src="./image/Group.png" alt="spicy" class="icon-chili" />
+                  <img src="./image/Group.png" alt="spicy" class="icon-chili" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--card finish-->
+
+          <!--card1-->
+          <div class="food-card">
+            <img
+              src="./image/hamburger-7422976_1280.jpg"
+              alt="chicken wings"
+              class="food-image"
+            />
+
+            <div class="card-details">
+              <h2 class="card-title">french fries</h2>
+
+              <div class="card-meta">
+                <span class="category-title">category:</span>
+                <div class="icons-group">
+                  <span class="badge-n">S</span>
+                  <img src="./image/Group.png" alt="spicy" class="icon-chili" />
+                  <img src="./image/Group.png" alt="spicy" class="icon-chili" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--card finish-->
+
+          <!--card1-->
+          <div class="food-card">
+            <img
+              src="./image/hamburger-7422961_1280.jpg"
+              alt="chicken wings"
+              class="food-image"
+            />
+
+            <div class="card-details">
+              <h2 class="card-title">Hamburger</h2>
+
+              <div class="card-meta">
+                <span class="category-title">category:</span>
+                <div class="icons-group">
+                  <span class="badge-n">M</span>
+                  <img src="./image/Group.png" alt="spicy" class="icon-chili" />
+                  <img src="./image/Group.png" alt="spicy" class="icon-chili" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--card finish-->
+
+          <!--card1-->
+          <div class="food-card">
+            <img
+              src="./image/Lobster Ravioli.jpg"
+              alt="chicken wings"
+              class="food-image"
+            />
+
+            <div class="card-details">
+              <h2 class="card-title">Lobster Ravioli</h2>
+
+              <div class="card-meta">
+                <span class="category-title">category:</span>
+                <div class="icons-group">
+                  <span class="badge-n">M</span>
+                  <img src="./image/Group.png" alt="spicy" class="icon-chili" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--card finish-->
+
+          <!--card1-->
+          <div class="food-card">
+            <img
+              src="./image/Fish and Chips.jpg"
+              alt="chicken wings"
+              class="food-image"
+            />
+
+            <div class="card-details">
+              <h2 class="card-title">Fish and Chips</h2>
+
+              <div class="card-meta">
+                <span class="category-title">category:</span>
+                <div class="icons-group">
+                  <span class="badge-n">F</span>
+                  <img src="./image/Group.png" alt="spicy" class="icon-chili" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--card finish-->
+
+          <!--card1-->
+          <div class="food-card">
+            <img
+              src="./image/tiramisu.jpg"
+              alt="chicken wings"
+              class="food-image"
+            />
+
+            <div class="card-details">
+              <h2 class="card-title">Tiramisu</h2>
+
+              <div class="card-meta">
+                <span class="category-title">category:</span>
+                <div class="icons-group">
+                  <span class="badge-n">D</span>
+                  <img src="./image/cake.png" alt="sweety" class="icon-sweet" />
+                  <img src="./image/cake.png" alt="sweety" class="icon-sweet" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--card finish-->
+
+          <!--card1-->
+          <div class="food-card">
+            <img
+              src="./image/cremebrule.jpg"
+              alt="chicken wings"
+              class="food-image"
+            />
+
+            <div class="card-details">
+              <h2 class="card-title">Crème brûlée</h2>
+
+              <div class="card-meta">
+                <span class="category-title">category:</span>
+                <div class="icons-group">
+                  <span class="badge-n">D</span>
+                  <img src="./image/cake.png" alt="sweety" class="icon-sweet" />
+                  <img src="./image/cake.png" alt="sweety" class="icon-sweet" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--card finish-->
+
+          <!--card1-->
+          <div class="food-card">
+            <img
+              src="./image/Cappucino.png"
+              alt="chicken wings"
+              class="food-image"
+            />
+
+            <div class="card-details">
+              <h2 class="card-title">Cappuccino</h2>
+
+              <div class="card-meta">
+                <span class="category-title">category:</span>
+                <div class="icons-group">
+                  <span class="badge-n">D</span>
+                  <img src="./image/Group.png" alt="spicy" class="icon-chili" />
+                  <img src="./image/Group.png" alt="spicy" class="icon-chili" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--card finish-->
+
+          <!--card1-->
+          <div class="food-card">
+            <img
+              src="./image/images.jpg"
+              alt="chicken wings"
+              class="food-image"
+            />
+
+            <div class="card-details">
+              <h2 class="card-title">Coffee: Latte</h2>
+
+              <div class="card-meta">
+                <span class="category-title">category:</span>
+                <div class="icons-group">
+                  <span class="badge-n">D</span>
+                  <img src="./image/cake.png" alt="sweety" class="icon-sweet" />
+                  <img src="./image/cake.png" alt="sweety" class="icon-sweet" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--card finish-->
+        </div>
+
+        <div class="category-filter">
+          <button class="filter-button active">Starter</button>
+          <button class="filter-button">Main Course</button>
+          <button class="filter-button">Drinks</button>
+          <button class="filter-button">Desserts</button>
+        </div>
+      </main>
+
+      <!--right sidebar-->
+      <aside class="sidebar-right">
+        <div class="order-header">
+          <h2 class="order-title">Order #</h2>
+          <div class="order-meta">
+            <i class="bx bx-user"></i>
+            <span>GUESS:</span>
+            <span>2</span>
+          </div>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="order-list">
+          <!--card1-->
+          <div class="order-item">
+            <img
+              src="./image/hamburger-7422976_1280.jpg"
+              alt="hamburger"
+              class="order-image"
+            />
+            <div class="order-info">
+              <h4 class="item-title">HAMBURGER</h4>
+              <p class="item-price">$15.00</p>
+            </div>
+          </div>
+
+          <!--card2-->
+
+          <div class="order-item">
+            <img
+              src="./image/greek salad.jpg"
+              alt="greek salad"
+              class="order-image"
+            />
+            <div class="order-info">
+              <h4 class="item-title">GREEK SALAD</h4>
+              <p class="item-price">$12.00</p>
+            </div>
+          </div>
+
+          <!--card3-->
+
+          <div class="order-item">
+            <img
+              src="./image/tiramisu.jpg"
+              alt="tiramisu"
+              class="order-image"
+            />
+            <div class="order-info">
+              <h4 class="item-title">TIRAMISU</h4>
+              <p class="item-price">$8.00</p>
+            </div>
+          </div>
+
+          <!--finish-->
+        </div>
+
+        <div class="line"></div>
+
+        <div class="order-footer">
+          <div class="calc-row">
+            <span>SUBTOTAL</span>
+            <span>$ 35.00</span>
+          </div>
+
+          <div class="calc-service">
+            <span>SERVICE CHARGE</span>
+
+            <span>10%</span>
+          </div>
+
+          <div class="line"></div>
+
+          <div class="total-row">
+            <span>TOTAL</span>
+            <span>$38.50</span>
+          </div>
+
+          <button class="btn-create">CREATE ORDER</button>
+          <button class="btn-cancel">CANCEL ORDER</button>
+        </div>
+      </aside>
+    </div>
+  </body>
+</html>
